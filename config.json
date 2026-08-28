@@ -1,0 +1,10 @@
+{
+    "_comment": "STUDIO config, owned by the pipeline team. Artists do not edit this. Can live on a network path and be pointed to via the MBE_CONFIG env var.",
+    "log_dir": "",
+    "default_output_dir": "",
+    "default_separator": "_",
+    "default_formats": ["stub"],
+    "allowed_formats": ["fbx", "obj", "abc", "usd", "stub"],
+    "up_axis": "y",
+    "unit_scale": 1.0
+}
